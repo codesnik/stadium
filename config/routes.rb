@@ -11,4 +11,7 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+
+  get "/cdn-cgi/image/(:filters)/(:key)" => "images#show"
+  get "/(:key)" => "images#original"
 end
